@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh3648: laboratorios interactivos de Diagnóstico por imagen"
+version: "1.0.0"
+license: MIT
+url: "https://campusia-mastermedurgencias.github.io/umh3648/"
+repository-code: "https://github.com/campusia-mastermedurgencias/umh3648"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Hernández Blasco"
+    given-names: "Luis Manuel"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0001-7484-2452"
+  - family-names: "Arenas Jiménez"
+    given-names: "Juan José"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5044-0173"
+  - family-names: "García Garrigós"
+    given-names: "Elena"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0001-7903-8113"
+  - family-names: "Ardoy Ibáñez"
+    given-names: "Francisco Manuel"
+    affiliation: "Universidad Miguel Hernández de Elche"

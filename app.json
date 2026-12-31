@@ -1,0 +1,68 @@
+{
+  "slug": "umh3648",
+  "name": "umh3648",
+  "tagline": "Diagnóstico por imagen (UMH 3648)",
+  "description": "Seis laboratorios interactivos y un simulacro de examen: radiación y contraste, tromboembolia pulmonar, dolor abdominal, traumatismo craneal, reglas de Ottawa y NEXUS, y síndrome aórtico agudo. Máster en Medicina de Urgencias-Emergencias de la UMH.",
+  "eyebrow": "UMH 3648 · Máster Universitario en Medicina de Urgencias-Emergencias",
+  "h1": "La prueba justa, *sin radiar de más*",
+  "lede": "Seis laboratorios y un simulacro de examen.",
+  "logo_icon": "eye",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh3648 · Diagnostic imaging"
+    },
+    "pt": {
+      "title": "umh3648 · Diagnóstico por imagem"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Luis Manuel Hernández Blasco",
+      "orcid": "0000-0001-7484-2452",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Juan José Arenas Jiménez",
+      "orcid": "0000-0002-5044-0173",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Elena García Garrigós",
+      "orcid": "0000-0001-7903-8113",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Francisco Manuel Ardoy Ibáñez",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    }
+  ]
+}
